@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Engineering Defense - Waspada Ancaman Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="background-animation">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <div class="particles" id="particles-js"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>CyberShield</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Beranda</a>
+                <a href="#threats" class="nav-link">Jenis Ancaman</a>
+                <a href="#impacts" class="nav-link">Dampak</a>
+                <a href="#cases" class="nav-link">Kasus Indonesia</a>
+                <a href="#protection" class="nav-link">Perlindungan</a>
+                <a href="#game" class="nav-link">Game Edukasi</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>Peringatan Keamanan Digital</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Waspada</span>
+                    <span class="title-highlight">Social Engineering</span>
+                    <span class="title-line">Ancaman Terselubung di Dunia Digital</span>
+                </h1>
+                <p class="hero-description">
+                    Setiap hari, ribuan orang Indonesia menjadi korban manipulasi psikologis yang dirancang untuk mencuri data sensitif. 
+                    Pelajari cara mengenali dan melindungi diri dari ancaman yang tidak terlihat ini.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="78">0</span>
+                        <span class="stat-label">% Serangan Siber</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="4">0</span>
+                        <span class="stat-label">Juta Korban/Tahun</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="88">0</span>
+                        <span class="stat-label">% Berhasil Dicegah</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" id="learn-more-btn">
+                        <span>Pelajari Sekarang</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary" id="watch-video-btn">
+                        <i class="fas fa-play"></i>
+                        <span>Tonton Video</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="threat-visualization">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="fake-notification">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <div class="notification-content">
+                                    <h4>Aktivitas Mencurigakan Terdeteksi</h4>
+                                    <p>Klik untuk verifikasi akun Anda</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="warning-signs">
+                        <div class="warning-sign" data-tooltip="Email phishing">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="warning-sign" data-tooltip="Panggilan palsu">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="warning-sign" data-tooltip="Link berbahaya">
+                            <i class="fas fa-link"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Threat Types Section -->
+    <section class="threats-section" id="threats">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">6 Jenis Ancaman Social Engineering</h2>
+                <p class="section-subtitle">Kenali berbagai teknik manipulasi yang digunakan penyerang</p>
+            </div>
+            <div class="threats-grid">
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <h3>Phishing</h3>
+                    <p>Email atau pesan palsu yang meniru institusi terpercaya untuk mencuri informasi sensitif seperti kredensial login dan data kartu kredit.</p>
+                    <div class="threat-stats">
+                        <div class="stat">
+                            <span>65%</span>
+                            <small>Serangan Dimulai</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-theater-masks"></i>
+                    </div>
+                    <h3>Pretexting</h3>
+                    <p>Penyerang membuat skenario palsu dan identitas fiktif untuk mendapatkan informasi pribadi korban melalui interaksi yang tampak sah.</p>
+                    <div class="threat-stats">
+                        <div class="stat">
+                            <span>23%</span>
+                            <small>Kasus Perusahaan</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Baiting</h3>
+                    <p>Menawarkan sesuatu yang menarik seperti hadiah atau software gratis untuk memancing korban mengunduh malware atau memberikan data.</p>
+                    <div class="threat-stats">
+                        <div class="stat">
+                            <span>42%</span>
+                            <small>Target Individu</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Quid Pro Quo</h3>
+                    <p>Penyerang menawarkan bantuan atau layanan sebagai imbalan informasi, seperti "teknisi" yang meminta akses untuk "memperbaiki" masalah.</p>
+                    <div class="threat-stats">
+                        <div class="stat">
+                            <span>18%</span>
+                            <small>Serangan Telepon</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <h3>Vishing</h3>
+                    <p>Voice phishing melalui telepon, di mana penyerang berpura-pura sebagai perwakilan resmi dari institusi untuk mendapatkan informasi sensitif.</p>
+                    <div class="threat-stats">
+                        <div class="stat">
+                            <span>27%</span>
+                            <small>Serangan Suara</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="threat-card">
+                    <div class="threat-icon">
+                        <i class="fas fa-address-card"></i>
+                    </div>
+                    <h3>CEO Fraud</h3>
+                    <p>Penyerang menyamar sebagai eksekutif perusahaan dan memerintahkan karyawan untuk mentransfer dana atau membagikan informasi sensitif.</p>
+                    <div class="threat-stats">
+                        <div class="stat">
+                            <span>12%</span>
+                            <small>Target Korporasi</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impacts Section -->
+    <section class="impacts-section" id="impacts">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dampak Mengkhawatirkan Social Engineering</h2>
+                <p class="section-subtitle">Konsekuensi serius yang mengancam individu dan organisasi di Indonesia</p>
+            </div>
+            <div class="impacts-container">
+                <div class="impact-visual">
+                    <div class="impact-radar">
+                        <div class="radar-circle">
+                            <div class="radar-sweep"></div>
+                            <div class="impact-point point-1" data-impact="Finansial">
+                                <div class="point-pulse"></div>
+                            </div>
+                            <div class="impact-point point-2" data-impact="Identitas">
+                                <div class="point-pulse"></div>
+                            </div>
+                            <div class="impact-point point-3" data-impact="Reputasi">
+                                <div class="point-pulse"></div>
+                            </div>
+                            <div class="impact-point point-4" data-impact="Psikologis">
+                                <div class="point-pulse"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="impact-content">
+                    <div class="impact-item active" data-impact="Finansial">
+                        <h3>Kerugian Finansial Langsung</h3>
+                        <p>Korban dapat mengalami kerugian finansial langsung yang signifikan melalui berbagai metode penipuan:</p>
+                        <ul>
+                            <li><strong>Penipuan transfer bank:</strong> Rata-rata kerugian Rp 25-100 juta per kasus dengan modus penipuan mengatasnamakan bank</li>
+                            <li><strong>Penyalahgunaan kartu kredit:</strong> Transaksi tidak sah mencapai Rp 5-50 juta per kartu yang disalahgunakan</li>
+                            <li><strong>Penipuan investasi bodong:</strong> Kerugian kolektif mencapai triliunan rupiah dengan iming-iming return tinggi</li>
+                            <li><strong>Pengeluaran tidak sah:</strong> Akun e-commerce dan dompet digital korban digunakan untuk pembelian ilegal</li>
+                            <li><strong>Biaya pemulihan:</strong> Biaya hukum, konsultan keamanan, dan penggantian dokumen mencapai Rp 5-20 juta</li>
+                        </ul>
+                    </div>
+                    <div class="impact-item" data-impact="Identitas">
+                        <h3>Pencurian & Penyalahgunaan Identitas</h3>
+                        <p>Informasi pribadi dicuri dan disalahgunakan untuk berbagai kejahatan:</p>
+                        <ul>
+                            <li><strong>Pembukaan akun kredit palsu:</strong> Ratusan juta rupiah pinjaman atas nama korban tanpa sepengetahuan mereka</li>
+                            <li><strong>Penyalahgunaan KTP & data pribadi:</strong> Pendaftaran SIM, paspor, dan dokumen resmi lainnya secara ilegal</li>
+                            <li><strong>Pembobolan akun finansial:</strong> Akses tidak sah ke rekening bank, investasi, dan aset digital</li>
+                            <li><strong>Pemalsuan dokumen hukum:</strong> Akta kelahiran, ijazah, dan sertifikat properti yang dipalsukan</li>
+                            <li><strong>Kerugian jangka panjang:</strong> Skor kredit rusak selama 5-7 tahun, mempengaruhi kemampuan pinjaman masa depan</li>
+                        </ul>
+                    </div>
+                    <div class="impact-item" data-impact="Reputasi">
+                        <h3>Kerusakan Reputasi & Kepercayaan</h3>
+                        <p>Dampak reputasi yang sulit dipulihkan bagi individu dan organisasi:</p>
+                        <ul>
+                            <li><strong>Kehilangan kepercayaan klien:</strong> Bisnis kehilangan 30-60% pelanggan setelah kebocoran data</li>
+                            <li><strong>Dampak negatif pada nilai merek:</strong> Penurunan 15-40% nilai merek perusahaan yang terdampak</li>
+                            <li><strong>Konsekuensi hukum dan regulasi:</strong> Denda OJK dan regulator lainnya mencapai miliaran rupiah</li>
+                            <li><strong>Penurunan nilai saham:</strong> Perusahaan publik mengalami penurunan 10-25% nilai saham</li>
+                            <li><strong>Rusaknya hubungan bisnis:</strong> Mitra bisnis menghentikan kerjasama bernilai ratusan juta hingga miliaran</li>
+                        </ul>
+                    </div>
+                    <div class="impact-item" data-impact="Psikologis">
+                        <h3>Dampak Psikologis & Sosial</h3>
+                        <p>Trauma emosional yang mempengaruhi kualitas hidup korban:</p>
+                        <ul>
+                            <li><strong>Stres dan kecemasan berkelanjutan:</strong> 75% korban mengalami gangguan tidur dan kecemasan selama 6+ bulan</li>
+                            <li><strong>Rasa malu dan bersalah:</strong> Korban merasa malu mengakui telah tertipu, menghambat proses pemulihan</li>
+                            <li><strong>Kesulitan mempercayai institusi:</strong> Hilangnya kepercayaan terhadap bank, pemerintah, dan layanan publik</li>
+                            <li><strong>Gangguan hubungan sosial:</strong> Ketegangan dalam keluarga dan pertemanan karena saling menyalahkan</li>
+                            <li><strong>Dampak ekonomi keluarga:</strong> Kerugian finansial mempengaruhi pendidikan anak dan kesejahteraan keluarga</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="cases-section" id="cases">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kasus Nyata Social Engineering di Indonesia</h2>
+                <p class="section-subtitle">Belajar dari insiden nyata yang menggemparkan Indonesia</p>
+            </div>
+            <div class="cases-timeline">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020</div>
+                        <div class="timeline-content">
+                            <h3>Nasabah BRI Kehilangan Rp 44 Juta dalam 11 Menit</h3>
+                            <p>Indonesia mulai diguncang oleh maraknya serangan vishing (voice phishing) — bentuk klasik dari social engineering yang memanfaatkan telepon dan kepercayaan emosional korban.
+                               Pelaku berpura-pura sebagai petugas resmi bank dan mengklaim adanya aktivitas mencurigakan di rekening korban. Dengan teknik komunikasi yang meyakinkan, pelaku menciptakan rasa panik dan urgensi, 
+                               sehingga korban tanpa sadar memberikan kode OTP. Dalam waktu 11 menit, saldo korban sebesar Rp 44 juta lenyap. Kasus ini menjadi pelajaran penting tentang bagaimana rasa takut dan kepanikan bisa dimanipulasi untuk mendapatkan akses digital secara sah dari korban sendiri.</p>
+                            <div class="case-stats">
+                                <div class="case-stat">
+                                    <strong>Kategori:</strong> Vishing dan OTP Fraud
+                                </div>
+                                <div class="case-stat">
+                                    <strong>Sumber:</strong> Kompas Regional
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2021</div>
+                        <div class="timeline-content">
+                            <h3>Aplikasi Tiruan PeduliLindungi & Hoaks Keamanan Data</h3>
+                            <p>Pandemi COVID-19 membuka ruang baru bagi cybercriminals untuk memanfaatkan ketergantungan masyarakat pada aplikasi resmi pemerintah.
+                               Aplikasi palsu PeduliLindungi yang tersebar melalui situs tidak resmi mengandung malware dan spyware, yang memungkinkan pelaku mencuri data pribadi, lokasi, dan izin kamera. Serangan ini bukan hanya berorientasi pada pencurian data, tapi juga membangun ekosistem kepercayaan palsu (trust exploitation).</p>
+                            <div class="case-stats">
+                                <div class="case-stat">
+                                    <strong>Kategori:</strong> Phising APK
+                                </div>
+                                <div class="case-stat">
+                                    <strong>Sumber:</strong> Liputan6.com
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2022</div>
+                        <div class="timeline-content">
+                            <h3>Kebocoran Data 44 Juta Pengguna MyPertamina</h3>
+                            <p>Tahun 2022 menandai transisi besar menuju era data-driven attack.
+Peretas dengan identitas “Bjorka” berhasil menjual data pribadi 44 juta pengguna MyPertamina, termasuk NIK, NPWP, dan pendapatan.
+Lebih parah lagi, kebocoran ini memicu munculnya situs phishing tiruan MyPertamina, yang menipu korban agar memberikan OTP dan informasi kartu kredit. Tahun 2022 menandai transisi besar menuju era data-driven attack.
+Peretas dengan identitas “Bjorka” berhasil menjual data pribadi 44 juta pengguna MyPertamina, termasuk NIK, NPWP, dan pendapatan.
+Lebih parah lagi, kebocoran ini memicu munculnya situs phishing tiruan MyPertamina, yang menipu korban agar memberikan OTP dan informasi kartu kredit.</p>
+                            <div class="case-stats">
+                                <div class="case-stat">
+                                    <strong>Kategori:</strong> Fake Website dan Phising
+                                </div>
+                                <div class="case-stat">
+                                    <strong>Sumber:</strong> Kompas.com
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023</div>
+                        <div class="timeline-content">
+                            <h3>Penipuan Investasi PT. BSI Bodong</h3>
+                            <p>Serangan social engineering tahun ini lebih sistematis dan melibatkan simulasi perusahaan legal. Pelaku mengaku dari perusahaan investasi terdaftar di OJK, menawarkan return 3–5% per bulan. Modus dilakukan lewat telepon, WhatsApp, dan situs tiruan berdesain profesional.
+Hasilnya, lebih dari 2.500 orang tertipu dengan total kerugian mencapai Rp 350 miliar.</p>
+                            <div class="case-stats">
+                                <div class="case-stat">
+                                    <strong>Kategori:</strong> Investment Fraud
+                                </div>
+                                <div class="case-stat">
+                                    <strong>Sumber:</strong> Tempo, Kompas
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2024</div>
+                        <div class="timeline-content">
+                            <h3>Penipuan Giveaway Mengatasnamakan Baim Wong</h3>
+                            <p>Pelaku menciptakan akun media sosial tiruan menyerupai artis Baim Wong untuk mengumumkan “giveaway pemenang berhadiah uang tunai”.
+Korban diminta mengirim biaya administrasi atau mengklik tautan berbahaya.
+Kasus ini menunjukkan bentuk baru social engineering berbasis impersonasi figur publik dan kredibilitas sosial digital.</p>
+                            <div class="case-stats">
+                                <div class="case-stat">
+                                    <strong>Kategori:</strong> Fake Giveaway
+                                </div>
+                                <div class="case-stat">
+                                    <strong>Sumber:</strong> Detik.com
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2025</div>
+                        <div class="timeline-content">
+                            <h3>Deepfake & Manipulasi Hiperrealitas Digital</h3>
+                            <p>Fenomena deepfake menandai fase baru social engineering — bukan lagi manipulasi manusia oleh manusia, tapi manipulasi oleh kecerdasan buatan generatif (AI Generative).
+Teknologi ini mampu meniru wajah, suara, bahkan gestur seseorang untuk menciptakan realitas palsu yang nyaris tak bisa dibedakan. Dalam konteks hukum dan etika, deepfake dianggap sebagai serangan terhadap identitas manusia dan keotentikan informasi.
+Laporan UNODC (2024) memperkirakan kerugian global mencapai USD 445 miliar per tahun akibat manipulasi AI seperti ini. Artikel hukum oleh Muhammad Afif (MariNews, Mei 2025) menyoroti bahwa hukum Indonesia masih belum memiliki kerangka normatif untuk menghadapi fenomena ini.</p>
+                            <div class="case-stats">
+                                <div class="case-stat">
+                                    <strong>Kategori:</strong> AI Deepfake dan Voice Spoofing
+                                </div>
+                                <div class="case-stat">
+                                    <strong>Sumber:</strong> MariNews dan UNODC
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protection Section -->
+    <section class="protection-section" id="protection">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">10 Cara Membentengi Diri dari Social Engineering</h2>
+                <p class="section-subtitle">Langkah-langkah praktis untuk melindungi diri dan keluarga</p>
+            </div>
+            <div class="protection-grid">
+                <div class="protection-row">
+                    <div class="protection-card">
+                        <div class="protection-number">01</div>
+                        <div class="protection-content">
+                            <h3>Verifikasi Identitas Penelpon</h3>
+                            <p>Selalu minta informasi lengkap dan verifikasi melalui saluran resmi sebelum memberikan informasi apapun.</p>
+                            <ul>
+                                <li>Minta nama lengkap, divisi, dan nomor pegawai</li>
+                                <li>Telepon balik menggunakan nomor resmi dari website perusahaan</li>
+                                <li>Jangan percaya caller ID yang bisa dipalsukan</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="protection-card">
+                        <div class="protection-number">02</div>
+                        <div class="protection-content">
+                            <h3>Waspada Rasa Urgensi Buatan</h3>
+                            <p>Penyerang menciptakan keadaan darurat palsu untuk memotong proses berpikir kritis korban.</p>
+                            <ul>
+                                <li>Hati-hati dengan klaim "segera", "hari terakhir", "terbatas"</li>
+                                <li>Ingat: institusi resmi tidak memaksa keputusan cepat</li>
+                                <li>Ambil waktu untuk verifikasi independen</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="protection-card">
+                        <div class="protection-number">03</div>
+                        <div class="protection-content">
+                            <h3>Kelola Jejak Digital dengan Bijak</h3>
+                            <p>Batasi informasi pribadi yang dibagikan di media sosial dan platform online.</p>
+                            <ul>
+                                <li>Tinjau pengaturan privasi secara berkala</li>
+                                <li>Hindari membagikan lokasi real-time dan jadwal kegiatan</li>
+                                <li>Jangan posting foto dokumen resmi (KTP, SIM, Paspor)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="protection-card">
+                        <div class="protection-number">04</div>
+                        <div class="protection-content">
+                            <h3>Gunakan Autentikasi Multi-Faktor</h3>
+                            <p>Tambahkan lapisan keamanan ekstra untuk semua akun penting Anda.</p>
+                            <ul>
+                                <li>Aktifkan 2FA untuk email, media sosial, dan perbankan</li>
+                                <li>Gunakan authenticator app bukan SMS bila memungkinkan</li>
+                                <li>Simpan backup codes di tempat aman</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="protection-card">
+                        <div class="protection-number">05</div>
+                        <div class="protection-content">
+                            <h3>Periksa Email dengan Teliti</h3>
+                            <p>Kenali tanda-tanda email phishing sebelum mengklik tautan atau lampiran.</p>
+                            <ul>
+                                <li>Periksa alamat pengirim dengan cermat</li>
+                                <li>Arahkan kursor ke link untuk melihat URL sebenarnya</li>
+                                <li>Waspada permintaan informasi pribadi via email</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="protection-row">
+                    <div class="protection-card">
+                        <div class="protection-number">06</div>
+                        <div class="protection-content">
+                            <h3>Edukasi Keluarga dan Kolega</h3>
+                            <p>Berbagi pengetahuan tentang social engineering dengan orang terdekat.</p>
+                            <ul>
+                                <li>Diskusikan kasus penipuan terbaru dengan keluarga</li>
+                                <li>Laporkan upaya penipuan kepada pihak berwenang</li>
+                                <li>Ikuti pelatihan kesadaran keamanan siber</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="protection-card">
+                        <div class="protection-number">07</div>
+                        <div class="protection-content">
+                            <h3>Gunakan Password yang Kuat dan Unik</h3>
+                            <p>Buat password yang sulit ditebak dan berbeda untuk setiap akun.</p>
+                            <ul>
+                                <li>Gunakan kombinasi huruf, angka, dan simbol</li>
+                                <li>Minimal 12 karakter untuk akun penting</li>
+                                <li>Pertimbangkan password manager terpercaya</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="protection-card">
+                        <div class="protection-number">08</div>
+                        <div class="protection-content">
+                            <h3>Update Perangkat dan Aplikasi</h3>
+                            <p>Pastikan sistem operasi dan software selalu diperbarui.</p>
+                            <ul>
+                                <li>Aktifkan update otomatis bila memungkinkan</li>
+                                <li>Perbarui browser, plugin, dan antivirus secara berkala</li>
+                                <li>Hapus aplikasi yang tidak digunakan</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="protection-card">
+                        <div class="protection-number">09</div>
+                        <div class="protection-content">
+                            <h3>Backup Data Penting Secara Rutin</h3>
+                            <p>Siapkan cadangan data untuk memulihkan informasi jika terjadi insiden.</p>
+                            <ul>
+                                <li>Backup data penting ke cloud dan hard drive eksternal</li>
+                                <li>Test proses restore secara periodik</li>
+                                <li>Simpan backup di lokasi fisik yang berbeda</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="protection-card">
+                        <div class="protection-number">10</div>
+                        <div class="protection-content">
+                            <h3>Pasang dan Update Software Keamanan</h3>
+                            <p>Lindungi perangkat dengan antivirus dan firewall yang terupdate.</p>
+                            <ul>
+                                <li>Gunakan antivirus reputable dengan fitur anti-phishing</li>
+                                <li>Aktifkan firewall pada router dan perangkat</li>
+                                <li>Scan perangkat secara berkala untuk malware</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Section -->
+    <section class="game-section" id="game">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Simulasi Deteksi Social Engineering</h2>
+                <p class="section-subtitle">Uji kemampuan Anda mendeteksi dan mencegah serangan social engineering</p>
+            </div>
+            <div class="game-container">
+                <div class="game-intro" id="game-intro">
+                    <div class="game-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Deteksi Ancaman Digital</h3>
+                    </div>
+                    <p>Dalam simulator ini, Anda akan menghadapi berbagai skenario social engineering sehari-hari di Indonesia. Tugas Anda adalah mengidentifikasi teknik manipulasi yang digunakan dan memilih tindakan terbaik untuk melindungi diri.</p>
+                    <div class="game-features">
+                        <div class="feature">
+                            <i class="fas fa-scroll"></i>
+                            <span>5 Skenario Realistis</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-trophy"></i>
+                            <span>Sistem Poin & Level</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-user-clock"></i>
+                            <span>Waktu Fleksibel</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" id="start-game-btn">Mulai Simulasi</button>
+                </div>
+
+                <div class="game-interface" id="game-interface" style="display: none;">
+                    <div class="game-header">
+                        <div class="game-info">
+                            <div class="info-item">
+                                <span class="info-label">Level</span>
+                                <span class="info-value" id="level-display">1</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Skor</span>
+                                <span class="info-value" id="score-display">0</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Sisa Soal</span>
+                                <span class="info-value" id="questions-left">5</span>
+                            </div>
+                        </div>
+                        <div class="game-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill"></div>
+                            </div>
+                            <span id="progress-text">1/5</span>
+                        </div>
+                    </div>
+
+                    <div class="game-scenario" id="game-scenario">
+                        <!-- Scenario content will be loaded here -->
+                    </div>
+
+                    <div class="game-actions" id="game-actions">
+                        <!-- Action buttons will be loaded here -->
+                    </div>
+
+                    <div class="game-feedback" id="game-feedback">
+                        <!-- Feedback will be displayed here -->
+                    </div>
+
+                    <div class="game-navigation" id="game-navigation" style="display: none;">
+                        <button class="btn btn-primary" id="next-btn">Lanjut ke Soal Berikutnya</button>
+                    </div>
+                </div>
+
+                <div class="game-complete" id="game-complete" style="display: none;">
+                    <div class="completion-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Simulasi Selesai!</h3>
+                    </div>
+                    <div class="completion-stats">
+                        <div class="stat">
+                            <span class="stat-value" id="final-score">0</span>
+                            <span class="stat-label">Total Skor</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" id="correct-answers">0</span>
+                            <span class="stat-label">Jawaban Benar</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" id="total-questions">5</span>
+                            <span class="stat-label">Total Soal</span>
+                        </div>
+                    </div>
+                    <div class="completion-message" id="completion-message">
+                        <!-- Completion message will be displayed here -->
+                    </div>
+                    <button class="btn btn-primary" id="restart-game-btn">Main Lagi</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>CyberShield</span>
+                    </div>
+                    <p>Platform edukasi untuk meningkatkan kesadaran dan ketahanan masyarakat Indonesia terhadap ancaman social engineering di dunia digital.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Sumber Belajar</h4>
+                    <ul>
+                        <li><a href="#">E-Book Keamanan Digital</a></li>
+                        <li><a href="#">Video Tutorial</a></li>
+                        <li><a href="#">Kuis Interaktif</a></li>
+                        <li><a href="#">Glosarium Istilah</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Laporan Insiden</h4>
+                    <ul>
+                        <li><a href="#">Laporkan Penipuan</a></li>
+                        <li><a href="#">Pusat Bantuan Korban</a></li>
+                        <li><a href="#">Forum Diskusi</a></li>
+                        <li><a href="#">Hotline Darurat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> cybershield@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> +62 21 1234 5678</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Surabaya, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CyberShield. All rights reserved. | Dibuat dengan <i class="fas fa-heart"></i> untuk keamanan digital Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div class="modal" id="video-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="video-container">
+                <!-- gunakan URL embed YouTube agar bisa diputar di modal -->
+                <iframe id="educational-video" width="560" height="315"
+                  src="https://www.youtube.com/embed/v7VTJhkJUUY?si=c9WJ3q9pajnAqvKi"
+                  title="YouTube video player" frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen></iframe>
+            </div>
+            <!-- Tambahan: langsung link klik-able membuka YouTube di tab baru (sesuai permintaan) -->
+            <p style="text-align:center; margin-top:10px;">
+                <a class="video-direct-link" href="https://www.youtube.com/watch?v=v7VTJhkJUUY" target="_blank" rel="noopener noreferrer">
+                  Buka di YouTube (jika ingin menonton di tab baru)
+                </a>
+            </p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
